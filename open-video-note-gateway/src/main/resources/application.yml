@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: open-video-note-gateway
+
+server:
+  port: 28080

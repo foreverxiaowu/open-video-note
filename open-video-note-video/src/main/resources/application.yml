@@ -1,0 +1,7 @@
+server:
+  port: 28081
+
+spring:
+  application:
+    name: open-video-note-video
+
